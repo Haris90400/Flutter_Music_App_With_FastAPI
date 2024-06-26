@@ -1,2 +1,4 @@
 server/venv
 server/.env
+config.bat
+node_modules

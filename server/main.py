@@ -3,6 +3,8 @@ from models.base import Base
 from routes import auth,song
 from database import engine
 
+import utils.transport
+import utils.session
 # Initialize a FastAPI application instance
 app = FastAPI()
 
